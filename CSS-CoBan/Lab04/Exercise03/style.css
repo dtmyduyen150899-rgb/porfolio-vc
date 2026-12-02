@@ -1,2 +1,0 @@
-/* Exercise 4.3: một tệp stylesheet bên ngoài định dạng thành phần sản phẩm. */
-.product-card{max-width:380px;padding:22px;border:1px solid #dfe4dc;border-radius:12px;background:linear-gradient(145deg,#fff,#f3f7ec)}.product-tag{font-size:10px;font-weight:700;letter-spacing:.13em;color:#65852f}.product-card h2{margin:13px 0 5px}.product-card p{color:#66736d;font-size:13px}.product-card button{border:0;border-radius:6px;background:#17231f;color:#fff;padding:11px 15px;cursor:pointer}.product-card button:hover{background:#557723}

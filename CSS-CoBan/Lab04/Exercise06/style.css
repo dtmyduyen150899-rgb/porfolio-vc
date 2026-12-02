@@ -1,2 +1,0 @@
-/* Pseudo-class cho trạng thái liên kết và vị trí phần tử. */
-.demo-nav{display:flex;gap:8px;flex-wrap:wrap}.demo-nav a{padding:9px 13px;background:#f0f3eb;border-radius:6px;text-decoration:none}.demo-nav a:hover{background:#17231f;color:white}.demo-nav a:focus-visible{outline:3px solid #9dbd65;outline-offset:3px}.pseudo-demo li:first-child{font-weight:700;color:#4f7623}.pseudo-demo li:nth-child(2){color:#a05638}.pseudo-demo a:visited{color:#745692}

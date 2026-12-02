@@ -1,2 +1,0 @@
-/* Kết quả specificity: #special > .featured > p. */
-p.cascade-target{color:#407b48}.cascade-demo .featured{color:#b75e37}#special.cascade-target{color:#7650a5}.order-target{color:#2567a0}.cascade-demo .order-target{color:#a34b38}

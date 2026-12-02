@@ -1,2 +1,0 @@
-/* Cỡ chữ sử dụng px, rem, em và đơn vị linh hoạt. */
-.sizes-demo p{padding:9px 12px;border-bottom:1px solid #edf0e9}.size-px{font-size:16px}.size-rem{font-size:1.5rem;color:#486b2c}.size-em{font-size:1.25em}.size-fluid{font-size:clamp(1.2rem,4vw,2rem);font-weight:700;color:#7650a5}
