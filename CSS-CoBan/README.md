@@ -3,13 +3,14 @@
 Portfolio và các trang minh họa thực hành Introduction to CSS.
 
 ## Thông tin sinh viên
-- Họ và tên: **[Cập nhật họ và tên]**
-- MSSV: **[Cập nhật mã số sinh viên]**
-- Lớp học phần: **[Cập nhật lớp học phần]**
+- Họ và tên: **Đinh Thị Mỹ Duyên**
+- MSSV: **89244020101**
+- Lớp học phần: **Phát triển ứng dụng TMĐT - 26C3INF50902701**
 - Repository: https://github.com/dtmyduyen150899-rgb/porfolio-vc
-- GitHub Pages: **[Thêm URL sau khi bật Pages trong Settings → Pages]**
+- GitHub cá nhân: https://github.com/dtmyduyen150899-rgb
+- GitHub Pages (sau khi bật Pages): https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/
 
-> Hãy thay nội dung trong ngoặc vuông bằng thông tin thật. Các ảnh minh chứng phải được tự chụp từ mã nguồn và trình duyệt; không sử dụng ảnh mẫu thay thế.
+> Xác nhận URL Pages trong Settings → Pages sau khi triển khai. Ảnh minh chứng cho báo cáo phải được chụp trực tiếp từ mã nguồn và trình duyệt trong quá trình làm bài.
 
 ## Mục tiêu
 Thực hành CSS nội tuyến, nhúng và bên ngoài; selectors; cascade/specificity; box model; background; font và định dạng đoạn văn. Qua đó hiểu cách CSS định dạng cấu trúc HTML thành giao diện nhất quán, dễ đọc và thích ứng với thiết bị.
@@ -34,12 +35,12 @@ CSS-CoBan/
 - **4.8–4.10:** Cascade/specificity, borders/margins/padding và background.
 - **4.11–4.13:** Font sizes, fonts và CSS paragraphs.
 
-Mỗi trang bài tập có ví dụ trực quan và tệp CSS riêng, đồng thời dùng stylesheet chung. Các ví dụ trong repository là phần minh họa tự tạo theo mô tả yêu cầu; hãy đối chiếu Lab04.pdf và thay/bổ sung nội dung nếu tài liệu lớp yêu cầu chính xác các bước hoặc tài nguyên khác. Exercise 4.2 được tự tạo do gói tài nguyên được mô tả là thiếu file mẫu.
+Mỗi trang bài tập có ví dụ trực quan và tệp CSS riêng, đồng zamanda dùng stylesheet chung. Các ví dụ trong repository là phần minh họa tự tạo theo mô tả yêu cầu; hãy đối chiếu Lab04.pdf và thay/bổ sung nội dung nếu tài liệu lớp yêu cầu chính xác các bước hoặc tài nguyên khác. Exercise 4.2 được tự tạo do gói tài nguyên được mô tả là thiếu file mẫu.
 
 ## Truy cập
-- Portfolio: mở `index.html` trong thư mục này.
-- Danh sách và các Exercise: mở `Lab04/index.html`.
-- GitHub Pages thường có dạng `https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/` sau khi cấu hình Pages trên branch và thư mục phù hợp. Hãy xác nhận URL Pages thực tế trong Settings.
+- Portfolio: https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/
+- Danh sách và các Exercise: https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/Lab04/
+- Nếu Pages chưa được bật, cấu hình Settings → Pages để triển khai từ branch `main`, thư mục repository root; sau đó kiểm tra URL Pages thực tế.
 
 ## Báo cáo và kiểm tra trước khi nộp
-Dùng `REPORT-TEMPLATE.md` để soạn báo cáo Word với tên `MSSV_HoTen_CSS_CoBan.docx`. Tự chụp ảnh rõ nét cho cả mã nguồn lẫn trình duyệt, thêm chú thích, kiểm tra tất cả liên kết/CSS/ảnh sau khi triển khai, cập nhật thông tin cá nhân và URL Pages. Repository không thể chứa ảnh chụp thực tế thay cho bạn nếu chưa có ảnh từ môi trường thực hành.
+Dùng `REPORT-TEMPLATE.md` để soạn báo cáo Word với tên `89244020101_DinhThiMyDuyen_CSS_CoBan.docx`. Tự chụp ảnh rõ nét cho cả mã nguồn lẫn trình duyệt, thêm chú thích, kiểm tra tất cả liên kết/CSS/ảnh sau khi triển khai, cập nhật URL Pages thực tế và hoàn thiện phần tự đánh giá bằng trải nghiệm của bạn.

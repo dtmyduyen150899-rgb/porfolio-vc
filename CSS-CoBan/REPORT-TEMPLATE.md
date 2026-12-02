@@ -1,13 +1,13 @@
 # Báo cáo thực hành CSS cơ bản — Lab 04
 
-> Dàn ý để chuyển thành file Word `.docx`; thay mọi phần trong ngoặc vuông, thêm ảnh chụp thực tế và xóa hướng dẫn này trước khi nộp. Không dùng ảnh minh họa lấy từ Internet.
+> Dàn ý để chuyển thành file Word `.docx`; bổ sung ảnh chụp thực tế và hoàn thiện phần tự đánh giá bằng trải nghiệm của bạn. Không dùng ảnh minh họa lấy từ Internet.
 
 ## 1. Thông tin sinh viên
-- Họ và tên: [Họ và tên]
-- MSSV: [Mã số sinh viên]
-- Lớp học phần: [Lớp]
+- Họ và tên: Đinh Thị Mỹ Duyên
+- MSSV: 89244020101
+- Lớp học phần: Phát triển ứng dụng TMĐT - 26C3INF50902701
 - Repository: https://github.com/dtmyduyen150899-rgb/porfolio-vc
-- GitHub Pages: [URL Pages đã triển khai]
+- GitHub Pages: https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/ (xác nhận sau khi bật Pages)
 
 ## 2. Kết quả từng Exercise
 Với **mỗi bài 4.1 đến 4.13**, ghi tên bài, mô tả ngắn gọn điều đã làm, chèn ảnh mã nguồn HTML/CSS và ảnh kết quả thật trên trình duyệt. Mỗi ảnh cần có chú thích.
@@ -34,8 +34,8 @@ Với **mỗi bài 4.1 đến 4.13**, ghi tên bài, mô tả ngắn gọn đi�
 [Viết bằng lời của bạn về điều đã học, bài hữu ích/khó nhất và lý do, cách áp dụng vào giao diện thương mại điện tử như thẻ sản phẩm/menu/nút mua hàng/đánh giá, và kỹ năng muốn tiếp tục cải thiện. Không nộp nguyên văn nội dung mẫu trên website.]
 
 ## Kiểm tra cuối
-- [ ] Cá nhân hóa portfolio và README.
-- [ ] Đã bật GitHub Pages, điền URL thật và thử mở trang.
+- [ ] Đã kiểm tra thông tin cá nhân và thông tin lớp.
+- [ ] Đã bật GitHub Pages, xác nhận URL thật và thử mở trang.
 - [ ] Tất cả 13 bài, CSS và liên kết tương đối hoạt động.
-- [ ] Đã chụp ảnh thực tế, rõ nội dung, có chú thích.
-- [ ] Lưu bản Word thành `MSSV_HoTen_CSS_CoBan.docx` và nộp LMS.
+- [ ] Đã tự chụp ảnh thực tế, rõ nội dung, có chú thích.
+- [ ] Lưu bản Word thành `89244020101_DinhThiMyDuyen_CSS_CoBan.docx` và nộp LMS.
