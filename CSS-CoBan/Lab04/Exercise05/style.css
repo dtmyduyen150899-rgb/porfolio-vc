@@ -1,0 +1,1 @@
+[href^="https"]{color:#397b48}[href$=".pdf"]{color:#a34a37}.attribute-demo{display:grid;justify-items:start;gap:13px}.attribute-demo input[type="email"]{border:2px solid #99b76c;border-radius:5px;padding:10px;font:inherit}.attribute-demo [lang="vi"]{background:#eff4e8;padding:8px}.attribute-demo [class~="token"]{font-weight:700;color:#6552a0}

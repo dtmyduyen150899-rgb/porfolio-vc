@@ -1,0 +1,2 @@
+/* Box model: vùng màu phân biệt các lớp. */
+.outer-box{background:#f5ebd6;padding:13px;border:1px dashed #bb9654}.border-box{background:#e6f0d4;border:4px solid #789744;padding:14px}.padding-box{background:#dceaf2;padding:17px;border:1px solid #8daaba}.content-box{min-height:75px;display:grid;place-content:center;text-align:center;background:#fff;border:1px solid #dfe4dc;border-radius:5px;font-weight:700;color:#354b33}.box-label{display:block;font-size:9px;letter-spacing:.1em;font-weight:700;color:#5a6559;margin-bottom:8px}

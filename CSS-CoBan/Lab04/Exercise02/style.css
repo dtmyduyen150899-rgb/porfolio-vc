@@ -1,0 +1,3 @@
+/* Tệp ngoài này bổ sung một quy tắc cùng độ đặc hiệu với quy tắc nhúng. */
+.demo .embedded-sample{border-left:4px solid #315d8e}
+.demo .override{color:#bd5d37}
