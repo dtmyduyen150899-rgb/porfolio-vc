@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #27304a;
+    background: #f4f6fb;
+}
+
+.exercise-shell {
+    width: min(900px, calc(100% - 32px));
+    margin: 40px auto;
+    padding: 32px;
+    background: white;
+    border: 1px solid #dde4f2;
+    border-radius: 12px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #5d73a5;
+    font-weight: bold;
+}
+
+.demo-box {
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #788bb5;
+    background: #edf2ff;
+}
+
+.highlight {
+    color: #b35c38;
+    font-weight: bold;
+}
+
+#special {
+    color: white;
+    background: #6079b9;
+    padding: 12px;
+}
+
+[data-kind="demo"] {
+    border: 3px dashed #6879a5;
+}
+
+a:link {
+    color: #405d9c;
+}
+
+a:visited {
+    color: #7b4d99;
+}
+
+a:hover {
+    color: #d17b46;
+}
+
+a:active {
+    color: #c83e3e;
+}
+
+.nav-list {
+    list-style: square;
+    padding-left: 24px;
+}
+
+.nav-list li {
+    margin: 8px 0;
+}
+
+.context article p {
+    color: #3f4f73;
+}
+
+.context article > p {
+    font-weight: bold;
+}
+
+.context h2 + p {
+    border-left: 4px solid #7188bb;
+    padding-left: 12px;
+}
+
+.cascade-box {
+    color: green;
+}
+
+.cascade-box.demo {
+    color: blue;
+}
+
+#cascade-id {
+    color: red;
+}
+
+.box-model {
+    width: 260px;
+    margin: 24px auto;
+    padding: 18px;
+    border: 5px solid #617db5;
+    background: #edf2ff;
+}
+
+.background-demo {
+    min-height: 180px;
+    border: 2px solid #617db5;
+    background-color: #dbe5f8;
+    background-image: linear-gradient(135deg, rgba(97,125,181,.25), rgba(255,255,255,.7));
+    background-position: center;
+}
+
+.font-px {
+    font-size: 20px;
+}
+
+.font-rem {
+    font-size: 1.5rem;
+}
+
+.font-em {
+    font-size: 1.25em;
+}
+
+.font-percent {
+    font-size: 120%;
+}
+
+.paragraph-demo {
+    text-align: justify;
+    text-indent: 32px;
+    line-height: 1.8;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px #aab4c8;
+}
