@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Báo cáo CSS cơ bản - Lab 04 | Đinh Thị Mỹ Duyên</title>
+  <style>
+    @page { size: A4; margin: 2cm; }
+    body { font-family: Arial, sans-serif; color: #243047; line-height: 1.55; max-width: 900px; margin: 0 auto; padding: 28px; }
+    h1, h2, h3 { color: #405b91; }
+    h1 { text-align: center; margin-top: 40px; }
+    .cover { text-align: center; padding: 70px 20px 50px; border-bottom: 3px solid #7188bb; }
+    .meta { border-collapse: collapse; width: 100%; margin: 18px 0; }
+    .meta td { border: 1px solid #cbd4e4; padding: 9px; }
+    .meta td:first-child { width: 28%; font-weight: bold; background: #edf2fb; }
+    .note { background: #fff6df; border-left: 4px solid #e0a437; padding: 12px 16px; }
+    .exercise { page-break-inside: avoid; border: 1px solid #ccd5e5; border-radius: 8px; padding: 16px; margin: 20px 0; }
+    .evidence { border: 1px dashed #8293b4; background: #f7f9fd; min-height: 105px; padding: 12px; margin: 10px 0; color: #54627a; }
+    .evidence strong { color: #34466b; }
+    .small { font-size: 0.92em; color: #526078; }
+    a { color: #405b91; }
+    @media print { body { padding: 0; } .exercise { page-break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <p>HỌC PHẦN: PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</p>
+    <h1>BÁO CÁO THỰC HÀNH CSS CƠ BẢN</h1>
+    <h2>LAB 04 — INTRODUCTION TO CSS</h2>
+    <p>Giảng viên: TS Nguyễn Mạnh Tuấn — tuannm@ueh.edu.vn</p>
+  </section>
+
+  <h2>1. Thông tin sinh viên</h2>
+  <table class="meta">
+    <tr><td>Họ và tên</td><td>Đinh Thị Mỹ Duyên</td></tr>
+    <tr><td>Mã số sinh viên</td><td>89244020101</td></tr>
+    <tr><td>Lớp học phần</td><td>26C3INF50902701</td></tr>
+    <tr><td>Repository</td><td><a href="https://github.com/dtmyduyen150899-rgb/porfolio-vc">https://github.com/dtmyduyen150899-rgb/porfolio-vc</a></td></tr>
+    <tr><td>GitHub Pages</td><td><a href="https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/">https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/</a></td></tr>
+    <tr><td>Thư mục bài thực hành</td><td>CSS-CoBan/Lab04/</td></tr>
+  </table>
+
+  <div class="note"><strong>Lưu ý trước khi nộp:</strong> Đây là bản báo cáo khung đã điền thông tin và mô tả nội dung. Các ô minh chứng bên dưới cần được thay bằng ảnh chụp thật từ mã nguồn và trình duyệt của sinh viên. Không nộp nguyên bản khi chưa chèn ảnh, kiểm tra đường dẫn và cập nhật mô tả cho đúng kết quả thực tế.</div>
+
+  <h2>2. Mục tiêu và nội dung thực hiện</h2>
+  <p>Lab 04 giúp em thực hành sử dụng CSS để định dạng tài liệu HTML, tổ chức quy tắc trong trang và trong tệp riêng, đồng thời quan sát cách trình duyệt áp dụng cascade và specificity. Các bài tập bao gồm nhóm bộ chọn, trạng thái liên kết, quan hệ giữa các phần tử, Box Model, màu và hình nền, kích thước/font chữ và định dạng đoạn văn. Mã nguồn được tổ chức theo từng thư mục Exercise trong <code>CSS-CoBan/Lab04</code> để dễ kiểm tra và truy cập.</p>
+
+  <h2>3. Nội dung từng Exercise và minh chứng</h2>
+  <p class="small">Với mỗi bài, chèn ít nhất một ảnh mã nguồn HTML/CSS và một ảnh kết quả mở trên trình duyệt. Ảnh nên rõ, có chú thích, thể hiện đúng bài và không che khuất nội dung cần kiểm tra.</p>
+
+  <section class="exercise"><h3>Exercise 4.1 — Adding Styles</h3><p><strong>Mô tả:</strong> Thực hành inline style trực tiếp trên phần tử HTML để thay đổi màu chữ, màu nền và quan sát phạm vi áp dụng của kiểu nội tuyến.</p><div class="evidence"><strong>Hình 1. Mã nguồn Exercise 4.1</strong><br>[Chèn ảnh chụp mã HTML có inline style tại đây]</div><div class="evidence"><strong>Hình 2. Kết quả Exercise 4.1 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.2 — Embedded Style Sheets</h3><p><strong>Mô tả:</strong> Khai báo quy tắc CSS trong thẻ <code>&lt;style&gt;</code> ở phần <code>&lt;head&gt;</code>; thử thay đổi quy tắc để quan sát cascade và thứ tự ưu tiên.</p><div class="evidence"><strong>Hình 3. Mã nguồn Exercise 4.2</strong><br>[Chèn ảnh chụp HTML và khối style tại đây]</div><div class="evidence"><strong>Hình 4. Kết quả Exercise 4.2 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.3 — External Style Sheets</h3><p><strong>Mô tả:</strong> Tách CSS sang tệp riêng và liên kết với HTML bằng thẻ <code>&lt;link&gt;</code>; kiểm tra đường dẫn tương đối và sự thay đổi giao diện khi chỉnh sửa CSS.</p><div class="evidence"><strong>Hình 5. Mã nguồn HTML/CSS Exercise 4.3</strong><br>[Chèn ảnh chụp thẻ link và tệp CSS tương ứng tại đây]</div><div class="evidence"><strong>Hình 6. Kết quả Exercise 4.3 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.4 — Element, Class, and ID Selectors</h3><p><strong>Mô tả:</strong> Áp dụng bộ chọn phần tử, class và id để định dạng các nhóm phần tử với phạm vi và mức độ cụ thể khác nhau.</p><div class="evidence"><strong>Hình 7. Mã nguồn Exercise 4.4</strong><br>[Chèn ảnh chụp mã nguồn tại đây]</div><div class="evidence"><strong>Hình 8. Kết quả Exercise 4.4 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.5 — Attribute Selectors</h3><p><strong>Mô tả:</strong> Thực hành chọn phần tử dựa trên thuộc tính và các cách khớp giá trị thuộc tính theo nội dung bài Lab.</p><div class="evidence"><strong>Hình 9. Mã nguồn Exercise 4.5</strong><br>[Chèn ảnh chụp mã nguồn tại đây]</div><div class="evidence"><strong>Hình 10. Kết quả Exercise 4.5 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.6 — Pseudo Selectors and Lists</h3><p><strong>Mô tả:</strong> Định dạng các trạng thái liên kết bằng pseudo-class và trình bày danh sách điều hướng; kiểm tra trạng thái hover/active thực tế.</p><div class="evidence"><strong>Hình 11. Mã nguồn Exercise 4.6</strong><br>[Chèn ảnh chụp mã nguồn tại đây]</div><div class="evidence"><strong>Hình 12. Kết quả Exercise 4.6 trên trình duyệt</strong><br>[Chèn ảnh chụp danh sách và trạng thái liên kết tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.7 — Contextual Selectors</h3><p><strong>Mô tả:</strong> Dùng bộ chọn theo quan hệ giữa các phần tử, gồm hậu duệ, con trực tiếp và phần tử cùng cấp, để áp dụng kiểu có điều kiện theo cấu trúc HTML.</p><div class="evidence"><strong>Hình 13. Mã nguồn Exercise 4.7</strong><br>[Chèn ảnh chụp mã nguồn tại đây]</div><div class="evidence"><strong>Hình 14. Kết quả Exercise 4.7 trên trình duyệt</strong><br>[Chèn ảnh chụp trang đã chạy tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.8 — CSS Cascade</h3><p><strong>Mô tả:</strong> So sánh các quy tắc CSS xung đột để quan sát vai trò của nguồn khai báo, specificity và thứ tự xuất hiện trong cascade.</p><div class="evidence"><strong>Hình 15. Mã nguồn Exercise 4.8</strong><br>[Chèn ảnh chụp các quy tắc cần so sánh tại đây]</div><div class="evidence"><strong>Hình 16. Kết quả Exercise 4.8 trên trình duyệt</strong><br>[Chèn ảnh kết quả thể hiện quy tắc thắng tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.9 — Borders, Margins, and Padding</h3><p><strong>Mô tả:</strong> Thực hành border, margin, padding và reset CSS; quan sát cách các thành phần của Box Model ảnh hưởng đến kích thước và khoảng cách.</p><div class="evidence"><strong>Hình 17. Mã nguồn Exercise 4.9</strong><br>[Chèn ảnh chụp các quy tắc Box Model tại đây]</div><div class="evidence"><strong>Hình 18. Kết quả Exercise 4.9 trên trình duyệt</strong><br>[Chèn ảnh kết quả thể hiện viền và khoảng cách tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.10 — Background Style</h3><p><strong>Mô tả:</strong> Định dạng màu nền, hình nền, vị trí nền và các nội dung background/sprite theo hướng dẫn của Lab; kiểm tra đường dẫn ảnh khi chạy trang.</p><div class="evidence"><strong>Hình 19. Mã nguồn và tài nguyên Exercise 4.10</strong><br>[Chèn ảnh chụp CSS background và ảnh/tài nguyên liên quan tại đây]</div><div class="evidence"><strong>Hình 20. Kết quả Exercise 4.10 trên trình duyệt</strong><br>[Chèn ảnh thể hiện nền và vị trí ảnh nền tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.11 — CSS Font Sizes</h3><p><strong>Mô tả:</strong> Thiết lập và so sánh kích thước chữ bằng px, rem và các đơn vị tương đối theo nội dung thực hành.</p><div class="evidence"><strong>Hình 21. Mã nguồn Exercise 4.11</strong><br>[Chèn ảnh chụp các khai báo kích thước chữ tại đây]</div><div class="evidence"><strong>Hình 22. Kết quả Exercise 4.11 trên trình duyệt</strong><br>[Chèn ảnh so sánh kích thước chữ tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.12 — CSS Fonts</h3><p><strong>Mô tả:</strong> Thiết lập font-family, font dự phòng và khai báo/sử dụng font bên ngoài theo hướng dẫn của tài liệu; kiểm tra font khi trang được tải.</p><div class="evidence"><strong>Hình 23. Mã nguồn Exercise 4.12</strong><br>[Chèn ảnh chụp khai báo font tại đây]</div><div class="evidence"><strong>Hình 24. Kết quả Exercise 4.12 trên trình duyệt</strong><br>[Chèn ảnh thể hiện kiểu chữ thực tế tại đây]</div></section>
+  <section class="exercise"><h3>Exercise 4.13 — CSS Paragraphs</h3><p><strong>Mô tả:</strong> Định dạng đoạn văn bằng căn lề, thụt đầu dòng, line-height, text-transform, letter-spacing và text-shadow.</p><div class="evidence"><strong>Hình 25. Mã nguồn Exercise 4.13</strong><br>[Chèn ảnh chụp các quy tắc định dạng đoạn văn tại đây]</div><div class="evidence"><strong>Hình 26. Kết quả Exercise 4.13 trên trình duyệt</strong><br>[Chèn ảnh đoạn văn sau khi định dạng tại đây]</div></section>
+
+  <h2>4. Tổng kết và tự đánh giá</h2>
+  <p>Qua Lab 04, em hiểu rõ hơn cách tách CSS khỏi nội dung HTML và lựa chọn inline, embedded hay external CSS tùy mục đích. Em đã thực hành các bộ chọn từ cơ bản đến theo thuộc tính, trạng thái và quan hệ giữa phần tử; đồng thời biết cascade và specificity quyết định quy tắc nào được áp dụng. Phần Box Model giúp em kiểm soát khoảng cách, đường viền và kích thước thành phần, còn các bài background và typography giúp giao diện dễ đọc, nhất quán hơn. Em thấy bài cascade và specificity cần tập trung nhất vì nhiều quy tắc có thể cùng tác động lên một phần tử. Những kỹ năng này có thể dùng để thiết kế thẻ sản phẩm, menu, nút mua hàng và khu vực đánh giá trong website thương mại điện tử. Em sẽ tiếp tục luyện responsive layout, đặt tên class rõ ràng và kiểm tra giao diện trên nhiều kích thước màn hình.</p>
+  <p class="small"><strong>Ghi chú:</strong> Hãy chỉnh đoạn tự đánh giá trên theo đúng trải nghiệm thực tế của em, nhất là bài hữu ích/khó nhất và kết quả đã làm.</p>
+
+  <h2>5. Kiểm tra trước khi nộp</h2>
+  <ul>
+    <li>Đã thay tất cả ô [Chèn ảnh...] bằng ảnh chụp thật, rõ nét, có chú thích.</li>
+    <li>Ảnh có cả mã nguồn HTML/CSS và kết quả chạy trên trình duyệt cho từng Exercise.</li>
+    <li>Đã kiểm tra lại các đường dẫn Repository, GitHub Pages và các trang Exercise.</li>
+    <li>Đã chỉnh mô tả và phần tự đánh giá đúng với quá trình thực hiện thực tế.</li>
+    <li>Đã lưu bản cuối cùng theo tên <strong>89244020101_DinhThiMyDuyen_CSS_CoBan.docx</strong>.</li>
+  </ul>
+  <p><strong>Cách tạo DOCX:</strong> Mở tệp HTML này bằng Microsoft Word (File → Open), chèn ảnh minh chứng vào các vị trí chỉ dẫn, sau đó chọn Save As và lưu dưới định dạng Word Document (.docx).</p>
+</body>
+</html>
