@@ -9,9 +9,9 @@
 <body>
 
 <header class="navbar">
-    <a class="logo" href="#">MY DUYEN.</a>
+    <a class="logo" href="#about">MY DUYEN.</a>
 
-    <nav>
+    <nav aria-label="Điều hướng chính">
         <a href="#about">Giới thiệu</a>
         <a href="#knowledge">Kiến thức</a>
         <a href="#exercises">Bài thực hành</a>
@@ -54,39 +54,39 @@
     <p class="sub-title">MY LEARNING JOURNEY</p>
     <h2>KIẾN THỨC ĐÃ HỌC</h2>
     <p class="section-description">
-        Qua Lab 04, mình đã biết cách sử dụng CSS để tạo ra giao diện nhất quán,
-        bố cục hợp lý và trải nghiệm người dùng dễ nhìn, thân thiện hơn.
+        Lab 04 giúp mình thực hành cách dùng CSS để định dạng giao diện, tổ chức bố cục
+        và cải thiện khả năng đọc, trải nghiệm người dùng trên website.
     </p>
 
     <div class="knowledge-grid">
         <div class="knowledge-card">
             <h3>Ba cách thêm CSS</h3>
-            <p>Mình phân biệt inline, embedded và external style sheet, đồng thời biết khi nào nên sử dụng từng cách.</p>
+            <p>Phân biệt inline, embedded và external style sheet; quan sát cascade khi các quy tắc cùng tác động lên phần tử.</p>
         </div>
 
         <div class="knowledge-card">
             <h3>Bộ chọn CSS</h3>
-            <p>Thành thạo element, class, ID, thuộc tính, pseudo-class và các bộ chọn hậu duệ, con trực tiếp và sibling.</p>
+            <p>Thực hành element, class, ID, attribute, pseudo-class và contextual selectors để chọn đúng phần tử HTML.</p>
         </div>
 
         <div class="knowledge-card">
             <h3>Cascade và Specificity</h3>
-            <p>Hiểu thứ tự ưu tiên của quy tắc, mức độ cụ thể của bộ chọn và cách trình duyệt quyết định style cuối cùng.</p>
+            <p>Tìm hiểu mức độ ưu tiên của quy tắc CSS, specificity và thứ tự khai báo.</p>
         </div>
 
         <div class="knowledge-card">
             <h3>CSS Box Model</h3>
-            <p>Vận dụng content, padding, border, margin, kích thước phần tử và CSS reset để kiểm soát bố cục.</p>
+            <p>Vận dụng border, margin, padding và CSS reset để kiểm soát kích thước, khoảng cách và bố cục.</p>
         </div>
 
         <div class="knowledge-card">
             <h3>Màu sắc và nền</h3>
-            <p>Định dạng màu nền, hình nền, vị trí, kích thước và các thành phần trang bằng CSS background.</p>
+            <p>Định dạng màu nền, hình nền, background-position và cách minh họa sprite.</p>
         </div>
 
         <div class="knowledge-card">
             <h3>Typography</h3>
-            <p>Thiết lập px, rem, em, %, font chữ, căn lề, thụt đầu dòng, line-height, letter-spacing và text-shadow.</p>
+            <p>Thực hành kích thước chữ, font chữ và định dạng đoạn văn bằng các thuộc tính CSS.</p>
         </div>
     </div>
 </section>
@@ -94,22 +94,34 @@
 <section class="section exercises" id="exercises">
     <p class="sub-title">PRACTICE WITH CSS</p>
     <h2>13 BÀI THỰC HÀNH LAB 04</h2>
-    <p class="section-description">Chọn từng bài để xem kết quả thực hành trên trình duyệt.</p>
+    <p class="section-description">Chọn một nhóm để mở bài đầu tiên, hoặc truy cập danh sách Lab 04 để xem đầy đủ các liên kết.</p>
 
+    <div class="exercise-grid" aria-label="Liên kết đến các nhóm bài thực hành">
+        <a href="Lab04/Exercise01/lab04-exercise01.html" class="exercise-card"><span>EXERCISE 4.1–4.3</span><h3>Adding Styles</h3><p>Inline, embedded và external CSS</p></a>
+        <a href="Lab04/Exercise04/lab04-exercise04.html" class="exercise-card"><span>EXERCISE 4.4–4.7</span><h3>CSS Selectors</h3><p>Element, class, ID, attribute, pseudo và contextual selectors</p></a>
+        <a href="Lab04/Exercise08/lab04-exercise08.html" class="exercise-card"><span>EXERCISE 4.8–4.10</span><h3>Cascade, Box Model, Background</h3><p>Specificity, khoảng cách và định dạng nền</p></a>
+        <a href="Lab04/Exercise11/lab04-exercise11.html" class="exercise-card"><span>EXERCISE 4.11–4.13</span><h3>Typography</h3><p>Font sizes, fonts và paragraphs</p></a>
+    </div>
+
+    <p class="section-description" style="margin-top: 24px;">
+        <a class="btn" href="Lab04/index.html">Mở danh sách đầy đủ Exercise 4.1–4.13</a>
+    </p>
+
+    <h3 style="margin-top: 42px;">Truy cập trực tiếp từng Exercise</h3>
     <div class="exercise-grid">
-        <a href="Lab04/Exercise01/lab04-exercise01.html" class="exercise-card"><span>EXERCISE 4.1</span><h3>Adding Styles</h3><p>Inline CSS</p></a>
-        <a href="Lab04/Exercise02/lab04-exercise02.html" class="exercise-card"><span>EXERCISE 4.2</span><h3>Embedded Style Sheets</h3><p>Embedded CSS</p></a>
-        <a href="Lab04/Exercise03/lab04-exercise03.html" class="exercise-card"><span>EXERCISE 4.3</span><h3>External Style Sheets</h3><p>External CSS</p></a>
+        <a href="Lab04/Exercise01/lab04-exercise01.html" class="exercise-card"><span>EXERCISE 4.1</span><h3>Adding Styles</h3><p>Inline styles</p></a>
+        <a href="Lab04/Exercise02/lab04-exercise02.html" class="exercise-card"><span>EXERCISE 4.2</span><h3>Embedded Style Sheets</h3><p>Thẻ style, cascade và specificity</p></a>
+        <a href="Lab04/Exercise03/lab04-exercise03.html" class="exercise-card"><span>EXERCISE 4.3</span><h3>External Style Sheets</h3><p>Liên kết file CSS riêng</p></a>
         <a href="Lab04/Exercise04/lab04-exercise04.html" class="exercise-card"><span>EXERCISE 4.4</span><h3>Element, Class, and ID</h3><p>CSS Selectors</p></a>
-        <a href="Lab04/Exercise05/lab04-exercise05.html" class="exercise-card"><span>EXERCISE 4.5</span><h3>Attribute Selectors</h3><p>Attribute CSS</p></a>
-        <a href="Lab04/Exercise06/lab04-exercise06.html" class="exercise-card"><span>EXERCISE 4.6</span><h3>Pseudo Selectors and Lists</h3><p>Pseudo-class</p></a>
-        <a href="Lab04/Exercise07/lab04-exercise07.html" class="exercise-card"><span>EXERCISE 4.7</span><h3>Contextual Selectors</h3><p>Contextual CSS</p></a>
-        <a href="Lab04/Exercise08/lab04-exercise08.html" class="exercise-card"><span>EXERCISE 4.8</span><h3>CSS Cascade</h3><p>Cascade và Specificity</p></a>
-        <a href="Lab04/Exercise09/lab04-exercise09.html" class="exercise-card"><span>EXERCISE 4.9</span><h3>Borders, Margins, Padding</h3><p>CSS Box Model</p></a>
-        <a href="Lab04/Exercise10/lab04-exercise10.html" class="exercise-card"><span>EXERCISE 4.10</span><h3>Background Style</h3><p>Background CSS</p></a>
-        <a href="Lab04/Exercise11/lab04-exercise11.html" class="exercise-card"><span>EXERCISE 4.11</span><h3>CSS Font Sizes</h3><p>Relative và fixed units</p></a>
-        <a href="Lab04/Exercise12/lab04-exercise12.html" class="exercise-card"><span>EXERCISE 4.12</span><h3>CSS Fonts</h3><p>Font Family</p></a>
-        <a href="Lab04/Exercise13/lab04-exercise13.html" class="exercise-card"><span>EXERCISE 4.13</span><h3>CSS Paragraphs</h3><p>Text Formatting</p></a>
+        <a href="Lab04/Exercise05/lab04-exercise05.html" class="exercise-card"><span>EXERCISE 4.5</span><h3>Attribute Selectors</h3><p>So khớp giá trị thuộc tính</p></a>
+        <a href="Lab04/Exercise06/lab04-exercise06.html" class="exercise-card"><span>EXERCISE 4.6</span><h3>Pseudo Selectors and Lists</h3><p>Trạng thái liên kết và danh sách</p></a>
+        <a href="Lab04/Exercise07/lab04-exercise07.html" class="exercise-card"><span>EXERCISE 4.7</span><h3>Contextual Selectors</h3><p>Descendant, child và sibling</p></a>
+        <a href="Lab04/Exercise08/lab04-exercise08.html" class="exercise-card"><span>EXERCISE 4.8</span><h3>CSS Cascade</h3><p>Cascade và specificity</p></a>
+        <a href="Lab04/Exercise09/lab04-exercise09.html" class="exercise-card"><span>EXERCISE 4.9</span><h3>Borders, Margins, Padding</h3><p>CSS Box Model và reset</p></a>
+        <a href="Lab04/Exercise10/lab04-exercise10.html" class="exercise-card"><span>EXERCISE 4.10</span><h3>Background Style</h3><p>Background, vị trí và sprite</p></a>
+        <a href="Lab04/Exercise11/lab04-exercise11.html" class="exercise-card"><span>EXERCISE 4.11</span><h3>CSS Font Sizes</h3><p>px, rem và đơn vị tương đối</p></a>
+        <a href="Lab04/Exercise12/lab04-exercise12.html" class="exercise-card"><span>EXERCISE 4.12</span><h3>CSS Fonts</h3><p>Font family và font bên ngoài</p></a>
+        <a href="Lab04/Exercise13/lab04-exercise13.html" class="exercise-card"><span>EXERCISE 4.13</span><h3>CSS Paragraphs</h3><p>Căn lề, line-height và text formatting</p></a>
     </div>
 </section>
 
