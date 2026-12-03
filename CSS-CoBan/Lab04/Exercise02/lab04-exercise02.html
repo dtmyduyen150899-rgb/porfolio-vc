@@ -1,20 +1,27 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercise 4.2 - Embedded Style Sheets</title>
-    <style>
-        body { font-family: Arial, sans-serif; }
-        h1 { color: blue; }
-        p { color: #6079b9; }
-        #special { color: red; font-weight: bold; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.2 - Embedded Style Sheets</title>
+  <style>
+    body { margin: 0; padding: 24px; font: 16px/1.6 Arial, sans-serif; color: #27304a; background: #f4f6fb; }
+    main { max-width: 760px; margin: 16px auto; padding: 32px; background: white; border: 1px solid #dde4f2; border-radius: 12px; }
+    h1 { color: #405d9c; }
+    p { color: #6079b9; }
+    .example { color: #26804b; }
+    #specific { color: #b43e3e; }
+    a { color: #405d9c; }
+  </style>
 </head>
 <body>
-    <h1>Embedded Style Sheet</h1>
-    <p>Đây là đoạn văn được định dạng trong thẻ style.</p>
-    <p id="special">Bộ chọn ID có mức ưu tiên cao hơn bộ chọn phần tử.</p>
-    <p><a href="../../index.html">Quay về trang chủ</a></p>
+  <main>
+    <p><a href="../../index.html">← Trang chủ CSS cơ bản</a></p>
+    <h1>Exercise 4.2 — Embedded Style Sheets</h1>
+    <p>Quy tắc CSS được khai báo trong thẻ <code>&lt;style&gt;</code> ở phần <code>&lt;head&gt;</code>.</p>
+    <p class="example">Đoạn này khớp bộ chọn phần tử p và class .example. Class có specificity cao hơn phần tử nên chữ màu xanh lá.</p>
+    <p class="example" id="specific">Đoạn này khớp p, .example và #specific. Bộ chọn ID có specificity cao nhất nên chữ màu đỏ.</p>
+    <p>Thử sửa màu trong các quy tắc hoặc thêm một quy tắc p khác để quan sát cascade: khi specificity bằng nhau, quy tắc khai báo sau sẽ thắng.</p>
+  </main>
 </body>
 </html>

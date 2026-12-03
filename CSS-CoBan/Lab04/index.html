@@ -3,33 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Danh sách bài thực hành CSS cơ bản Lab 04">
   <title>Lab 04 | CSS cơ bản</title>
-  <style>
-    body { max-width: 900px; margin: 40px auto; padding: 0 20px; font: 16px/1.6 Arial, sans-serif; color: #222; }
-    h1 { color: #5b42c2; }
-    ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 28px; padding-left: 24px; }
-    a { color: #4b36ad; }
-    .back { margin-top: 28px; }
-  </style>
+  <link rel="stylesheet" href="lab04.css">
 </head>
 <body>
-  <h1>13 bài thực hành CSS — Lab 04</h1>
-  <p>Chọn một bài để mở trực tiếp:</p>
-  <ol>
-    <li><a href="Exercise01/lab04-exercise01.html">Exercise 4.1 — Adding Styles</a></li>
-    <li><a href="Exercise02/lab04-exercise02.html">Exercise 4.2 — Embedded Style Sheets</a></li>
-    <li><a href="Exercise03/lab04-exercise03.html">Exercise 4.3 — External Style Sheets</a></li>
-    <li><a href="Exercise04/lab04-exercise04.html">Exercise 4.4 — Element, Class, and ID</a></li>
-    <li><a href="Exercise05/lab04-exercise05.html">Exercise 4.5 — Attribute Selectors</a></li>
-    <li><a href="Exercise06/lab04-exercise06.html">Exercise 4.6 — Pseudo Selectors and Lists</a></li>
-    <li><a href="Exercise07/lab04-exercise07.html">Exercise 4.7 — Contextual Selectors</a></li>
-    <li><a href="Exercise08/lab04-exercise08.html">Exercise 4.8 — CSS Cascade</a></li>
-    <li><a href="Exercise09/lab04-exercise09.html">Exercise 4.9 — Borders, Margins, Padding</a></li>
-    <li><a href="Exercise10/lab04-exercise10.html">Exercise 4.10 — Background Style</a></li>
-    <li><a href="Exercise11/lab04-exercise11.html">Exercise 4.11 — CSS Font Sizes</a></li>
-    <li><a href="Exercise12/lab04-exercise12.html">Exercise 4.12 — CSS Fonts</a></li>
-    <li><a href="Exercise13/lab04-exercise13.html">Exercise 4.13 — CSS Paragraphs</a></li>
-  </ol>
-  <p class="back"><a href="../">← Quay về trang portfolio</a></p>
+  <main class="exercise-shell lab-index">
+    <a class="back-link" href="../index.html">← Trang chủ CSS cơ bản</a>
+    <header class="lab-heading">
+      <p class="eyebrow">PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</p>
+      <h1>CSS cơ bản — Lab 04</h1>
+      <p>Thực hành cách áp dụng CSS, bộ chọn, cascade, box model, background và typography. Chọn một bài bên dưới để mở trực tiếp.</p>
+    </header>
+
+    <section aria-labelledby="group-styles">
+      <h2 id="group-styles">4.1–4.3 · Các cách thêm CSS</h2>
+      <ol class="exercise-list">
+        <li><a href="Exercise01/lab04-exercise01.html"><strong>Exercise 4.1</strong><span>Adding Styles — Inline styles</span></a></li>
+        <li><a href="Exercise02/lab04-exercise02.html"><strong>Exercise 4.2</strong><span>Embedded Style Sheets — thẻ style và cascade</span></a></li>
+        <li><a href="Exercise03/lab04-exercise03.html"><strong>Exercise 4.3</strong><span>External Style Sheets — liên kết file CSS</span></a></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="group-selectors">
+      <h2 id="group-selectors">4.4–4.7 · CSS Selectors</h2>
+      <ol class="exercise-list">
+        <li><a href="Exercise04/lab04-exercise04.html"><strong>Exercise 4.4</strong><span>Element, Class, and ID Selectors</span></a></li>
+        <li><a href="Exercise05/lab04-exercise05.html"><strong>Exercise 4.5</strong><span>Attribute Selectors</span></a></li>
+        <li><a href="Exercise06/lab04-exercise06.html"><strong>Exercise 4.6</strong><span>Pseudo Selectors and Lists</span></a></li>
+        <li><a href="Exercise07/lab04-exercise07.html"><strong>Exercise 4.7</strong><span>Contextual Selectors</span></a></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="group-cascade">
+      <h2 id="group-cascade">4.8–4.10 · Cascade, Box Model và Background</h2>
+      <ol class="exercise-list">
+        <li><a href="Exercise08/lab04-exercise08.html"><strong>Exercise 4.8</strong><span>CSS Cascade — specificity và thứ tự quy tắc</span></a></li>
+        <li><a href="Exercise09/lab04-exercise09.html"><strong>Exercise 4.9</strong><span>Borders, Margins, and Padding</span></a></li>
+        <li><a href="Exercise10/lab04-exercise10.html"><strong>Exercise 4.10</strong><span>Background Style — hình nền và vị trí</span></a></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="group-fonts">
+      <h2 id="group-fonts">4.11–4.13 · Typography</h2>
+      <ol class="exercise-list">
+        <li><a href="Exercise11/lab04-exercise11.html"><strong>Exercise 4.11</strong><span>CSS Font Sizes — px, rem, em và %</span></a></li>
+        <li><a href="Exercise12/lab04-exercise12.html"><strong>Exercise 4.12</strong><span>CSS Fonts — font-family và font ngoài</span></a></li>
+        <li><a href="Exercise13/lab04-exercise13.html"><strong>Exercise 4.13</strong><span>CSS Paragraphs — định dạng văn bản</span></a></li>
+      </ol>
+    </section>
+    <p class="index-note">Các bài 4.1–4.13 được tách thành từng trang HTML. Exercise 4.2 được tự tạo vì không có file mẫu trong bộ ZIP ban đầu.</p>
+  </main>
 </body>
 </html>

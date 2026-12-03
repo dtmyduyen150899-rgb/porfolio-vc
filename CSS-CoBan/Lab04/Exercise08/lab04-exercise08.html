@@ -1,5 +1,19 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Exercise 4.8</title><link rel="stylesheet" href="../lab04.css"></head>
-<body><main class="exercise-shell"><a class="back-link" href="../../index.html">← Trang chủ</a><h1>CSS Cascade</h1><p class="cascade-box demo" id="cascade-id">ID selector có specificity cao nhất, nên chữ hiển thị màu đỏ.</p></main></body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.8 - CSS Cascade</title>
+  <link rel="stylesheet" href="../lab04.css">
+</head>
+<body>
+  <main class="exercise-shell">
+    <a class="back-link" href="../../index.html">← Trang chủ CSS cơ bản</a>
+    <h1>Exercise 4.8 — CSS Cascade</h1>
+    <p class="cascade-box demo" id="cascade-id">Màu đỏ từ #cascade-id thắng .cascade-box và p.cascade-box.demo vì ID có specificity cao hơn.</p>
+    <p class="cascade-box demo">Màu xanh từ p.cascade-box.demo thắng .cascade-box vì bộ chọn có độ ưu tiên cao hơn.</p>
+    <p class="cascade-box">Màu xanh lá từ .cascade-box.</p>
+    <p>Thứ tự ưu tiên cơ bản: importance/origin, specificity, sau đó thứ tự khai báo. Khi các yếu tố trước bằng nhau, quy tắc xuất hiện sau được áp dụng.</p>
+  </main>
+</body>
 </html>

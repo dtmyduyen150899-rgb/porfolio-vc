@@ -1,5 +1,22 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Exercise 4.5</title><link rel="stylesheet" href="../lab04.css"></head>
-<body><main class="exercise-shell"><a class="back-link" href="../../index.html">← Trang chủ</a><h1>Attribute Selectors</h1><div data-kind="demo">Phần tử có thuộc tính data-kind được định dạng.</div><p><a href="#link">Liên kết có thuộc tính href</a></p></main></body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.5 - Attribute Selectors</title>
+  <link rel="stylesheet" href="../lab04.css">
+</head>
+<body>
+  <main class="exercise-shell">
+    <a class="back-link" href="../../index.html">← Trang chủ CSS cơ bản</a>
+    <h1>Exercise 4.5 — Attribute Selectors</h1>
+    <p>Bộ chọn thuộc tính cho phép áp dụng style dựa trên sự tồn tại hoặc giá trị của thuộc tính HTML.</p>
+    <div class="demo-box" data-kind="demo">[data-kind="demo"] — khớp chính xác toàn bộ giá trị.</div>
+    <div class="demo-box" data-kind="card-featured">[data-kind^="card"] — giá trị bắt đầu bằng “card”.</div>
+    <p data-file="lab-notes.pdf">[data-file$="pdf"] — giá trị kết thúc bằng “pdf”.</p>
+    <p data-tags="html css selectors">[data-tags~="css"] — một từ trong danh sách giá trị là “css”.</p>
+    <p lang="vi-VN">[lang|="vi"] — giá trị là “vi” hoặc bắt đầu bằng “vi-”.</p>
+    <p><a href="../../index.html">Quay về trang chủ</a></p>
+  </main>
+</body>
 </html>
