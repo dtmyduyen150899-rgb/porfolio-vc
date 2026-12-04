@@ -5,14 +5,11 @@ Kho lưu trữ chứa các bài thực hành lập trình web và portfolio cá 
 ## Nội dung
 
 - [CSS cơ bản](./CSS-CoBan/) — Lab 04 với các bài tập về CSS, bộ chọn, Box Model, nền, font chữ và đoạn văn.
-- [JavaScript](./JS/) — Các bài tập JavaScript, gồm trò chơi **Anh Hùng Rồng Gia**.
-- [Buổi 1](./bu%E1%BB%95i%201/) — Portfolio giới thiệu kinh nghiệm, học vấn và kỹ năng.
 
 ## Công nghệ sử dụng
 
 - HTML5
 - CSS3
-- JavaScript
 - GitHub Pages
 
 ## Demo trực tuyến
