@@ -1,19 +1,32 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exercise 4.8 - CSS Cascade</title>
-  <link rel="stylesheet" href="../lab04.css">
+   <meta charset="utf-8">
+   <title>Share Your Travels -- New York - Central Park</title>
+   <link rel="stylesheet" href="lab04-exercise08.css" />
 </head>
 <body>
-  <main class="exercise-shell">
-    <a class="back-link" href="../../index.html">← Trang chủ CSS cơ bản</a>
-    <h1>Exercise 4.8 — CSS Cascade</h1>
-    <p class="cascade-box demo" id="cascade-id">Màu đỏ từ #cascade-id thắng .cascade-box và p.cascade-box.demo vì ID có specificity cao hơn.</p>
-    <p class="cascade-box demo">Màu xanh từ p.cascade-box.demo thắng .cascade-box vì bộ chọn có độ ưu tiên cao hơn.</p>
-    <p class="cascade-box">Màu xanh lá từ .cascade-box.</p>
-    <p>Thứ tự ưu tiên cơ bản: importance/origin, specificity, sau đó thứ tự khai báo. Khi các yếu tố trước bằng nhau, quy tắc xuất hiện sau được áp dụng.</p>
-  </main>
+   This text is not within a p element.
+   <p>Reviews</p>
+   <div>
+      <p>By Ricardo on <time>September 15, 2015</time></p>
+      <p>Easy on the HDR buddy.</p>
+      This text is not within a p element.
+   </div>
+   <hr/>
+
+   <div>
+      <p>By Susan on <time>October 1, 2015</time></p>
+      <p>I love Central Park.</p>
+   </div>   
+   <hr/>
+   
+   <div>
+      <p class="last">By Dave on <time>October 15, 2015</time></p>
+      <p class="last" id="verylast">Thanks for posting.</p>
+   </div>   
+   <hr/>
+<a href="../index.html">&larr; Danh sách Exercise</a>
 </body>
 </html>
+
