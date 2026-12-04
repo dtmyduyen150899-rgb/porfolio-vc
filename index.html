@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang chủ portfolio và bài tập của Đinh Thị Mỹ Duyên. Truy cập CSS cơ bản, JavaScript và Buổi 1.">
+  <meta name="robots" content="index, follow">
+  <title>Portfolio | Đinh Thị Mỹ Duyên</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f4f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px 18px; }
+    main { width: min(920px, 100%); }
+    header { margin-bottom: 30px; text-align: center; }
+    header p { color: #667085; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); color: #172554; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card { display: block; padding: 24px; border: 1px solid #e3e8f2; border-radius: 18px; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 8px 24px #1725540a; transition: transform .18s ease, box-shadow .18s ease; }
+    .card:hover, .card:focus-visible { transform: translateY(-4px); box-shadow: 0 14px 30px #17255418; outline: none; }
+    .card h2 { margin: 0 0 10px; color: #4338ca; font-size: 1.25rem; }
+    .card p { margin: 0; color: #667085; line-height: 1.6; }
+    footer { margin-top: 28px; text-align: center; color: #667085; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Đinh Thị Mỹ Duyên</h1>
+      <p>Chào mừng bạn đến với portfolio và các bài thực hành của mình. Chọn một thư mục để xem nội dung.</p>
+    </header>
+
+    <nav class="projects" aria-label="Các thư mục nội dung">
+      <a class="card" href="CSS-CoBan/">
+        <h2>CSS cơ bản</h2>
+        <p>Portfolio CSS và các bài thực hành Lab 04.</p>
+      </a>
+      <a class="card" href="JS/">
+        <h2>JavaScript</h2>
+        <p>Các bài tập JavaScript và trò chơi Anh Hùng Rồng Gia.</p>
+      </a>
+      <a class="card" href="bu%E1%BB%95i%201/">
+        <h2>Buổi 1</h2>
+        <p>Portfolio giới thiệu, kinh nghiệm, học vấn và kỹ năng.</p>
+      </a>
+    </nav>
+
+    <footer>© 2026 Đinh Thị Mỹ Duyên</footer>
+  </main>
+</body>
+</html>
