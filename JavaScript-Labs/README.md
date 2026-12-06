@@ -1,10 +1,10 @@
 # JavaScript Labs – Phát triển ứng dụng TMĐT
 
 ## 1. Thông tin sinh viên
-- **Họ và tên:** [Họ và tên sinh viên]
-- **Mã số sinh viên:** [Mã số sinh viên]
-- **Lớp học phần:** [Lớp học phần]
-- **GitHub Repository:** [Link GitHub Repository]
+- **Họ và tên:** Đinh Thị Mỹ Duyên
+- **Mã số sinh viên:** 89244020101
+- **Lớp học phần:** 26C3INF50902701 
+- **GitHub Repository:** https://github.com/dtmyduyen150899-rgb/porfolio-vc
 - **GitHub Pages:** [Link GitHub Pages]
 
 ## 2. Mục tiêu thực hiện
