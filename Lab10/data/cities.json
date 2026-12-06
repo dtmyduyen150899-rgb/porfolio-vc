@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ho Chi Minh City"
+  },
+  {
+    "id": 2,
+    "name": "Hanoi"
+  },
+  {
+    "id": 3,
+    "name": "Da Nang"
+  },
+  {
+    "id": 4,
+    "name": "Calgary"
+  },
+  {
+    "id": 5,
+    "name": "Paris"
+  },
+  {
+    "id": 6,
+    "name": "Rome"
+  },
+  {
+    "id": 7,
+    "name": "Athens"
+  },
+  {
+    "id": 8,
+    "name": "Florence"
+  },
+  {
+    "id": 9,
+    "name": "London"
+  },
+  {
+    "id": 10,
+    "name": "Berlin"
+  },
+  {
+    "id": 11,
+    "name": "Madrid"
+  },
+  {
+    "id": 12,
+    "name": "Tokyo"
+  }
+]
