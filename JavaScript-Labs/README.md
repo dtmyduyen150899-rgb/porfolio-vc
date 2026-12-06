@@ -5,7 +5,7 @@
 - **Mã số sinh viên:** 89244020101
 - **Lớp học phần:** 26C3INF50902701 
 - **GitHub Repository:** https://github.com/dtmyduyen150899-rgb/porfolio-vc
-- **GitHub Pages:** [Link GitHub Pages]
+- **GitHub Pages:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs/
 
 ## 2. Mục tiêu thực hiện
 Hoàn thành 03 bài thực hành JavaScript (Lab 08, Lab 09, Lab 10) nhằm rèn luyện kỹ năng lập trình phía client: nắm vững cú pháp JavaScript nền tảng, thao tác cây DOM và xử lý sự kiện người dùng, cũng như ứng dụng thư viện jQuery và AJAX (GET Requests) vào xây dựng giao diện web tương tác cho ứng dụng thương mại điện tử.
@@ -30,9 +30,9 @@ JavaScript-Labs/
 - **Lab 10 – JavaScript 3: jQuery:** Cấu hình jQuery CDN kèm fallback nội bộ, bộ chọn cơ bản & nâng cao, gắn sự kiện theo chuỗi (`on`/`off`), chèn DOM động, hiệu ứng `fade`/`slide`/`animate`, pop-up xem trước ảnh theo chuột và gọi dữ liệu JSON qua `$.get()` / `jqXHR` (`.done()`, `.fail()`, `.always()`).
 
 ## 5. Đường dẫn GitHub Pages & Hướng dẫn truy cập
-- **Trang chủ:** `https://[username].github.io/[my-repository]/JavaScript-Labs/`
-- **Lab 08:** `https://[username].github.io/[my-repository]/JavaScript-Labs/Lab08/`
-- **Lab 09:** `https://[username].github.io/[my-repository]/JavaScript-Labs/Lab09/`
-- **Lab 10:** `https://[username].github.io/[my-repository]/JavaScript-Labs/Lab10/`
+- **Trang chủ:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs
+- **Lab 08:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs/Lab08/
+- **Lab 09:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs/Lab09/
+- **Lab 10:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs/Lab010/
 
 Mở trang chủ `index.html` trên GitHub Pages, sau đó chọn trực tiếp từng thẻ **Mở Lab 08 / Lab 09 / Lab 10** để xem danh sách các Exercise và chạy thử trực tiếp trên trình duyệt.
