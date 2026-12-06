@@ -1,51 +1,36 @@
 # Lab 04 – CSS cơ bản
 
-## Thông tin sinh viên
+## Sinh viên
 
-- **Họ và tên:** Đinh Thị Mỹ Duyên
-- **MSSV:** 89244020101
-- **Học phần:** Phát triển Thương mại điện tử
+- Họ và tên: Đinh Thị Mỹ Duyên
+- MSSV: 89244020101
+- Học phần: Phát triển Thương mại điện tử
 
-## Mục tiêu thực hiện Lab 04
+## Nội dung
 
-Thực hành sử dụng CSS để định dạng và trình bày trang web. Qua 13 bài tập, sinh viên tìm hiểu ba cách áp dụng CSS (inline, embedded và external), các bộ chọn, cascade và specificity, Box Model, màu sắc và hình nền, font chữ cùng cách định dạng đoạn văn.
+Lab 04 gồm 13 bài tập giúp làm quen với cách dùng CSS để tạo giao diện cho trang web.
 
-## Cấu trúc thư mục
+- Cách thêm CSS: inline, embedded và external
+- Bộ chọn phần tử, class, ID và thuộc tính
+- Pseudo-class và bộ chọn quan hệ
+- Kế thừa, độ ưu tiên và cascade
+- Box Model: border, margin và padding
+- Màu sắc, hình nền và CSS sprite
+- Font chữ và định dạng đoạn văn
 
-```text
-CSS-CoBan/
-├── index.html                 # Trang giới thiệu và danh sách bài tập CSS
-├── README.md                  # Thông tin về Lab 04
-├── css/
-│   ├── site.css               # Giao diện trang CSS cơ bản
-│   └── style.css
-├── images/                    # Hình ảnh dùng cho trang giới thiệu
-└── Lab04/
-    ├── index.html             # Trang điều hướng đến các bài Exercise
-    ├── lab04.css
-    ├── newyork.html
-    ├── Exercise01/ ... Exercise13/
-    └── images/                # Hình ảnh dùng trong bài thực hành
-```
+## Danh sách bài tập
 
-## Nội dung các nhóm Exercise
-
-| Nhóm bài | Nội dung thực hành |
+| Bài tập | Nội dung |
 |---|---|
-| **Exercise 4.1–4.3: Thêm CSS vào trang** | Làm quen với inline CSS, embedded stylesheet và external stylesheet. |
-| **Exercise 4.4–4.7: CSS Selectors** | Sử dụng bộ chọn phần tử, class, ID, thuộc tính, pseudo-class và bộ chọn theo ngữ cảnh/quan hệ giữa các phần tử. |
-| **Exercise 4.8–4.10: Cascade, Box Model và Background** | Tìm hiểu kế thừa, độ ưu tiên CSS, cascade; thực hành border, margin, padding và định dạng nền. |
-| **Exercise 4.11–4.13: Chữ và đoạn văn** | Thực hành cỡ chữ, font chữ và các thuộc tính định dạng đoạn văn. |
+| Exercise 4.1–4.3 | Thêm CSS bằng inline, embedded và external |
+| Exercise 4.4–4.7 | Tìm hiểu các loại bộ chọn CSS |
+| Exercise 4.8–4.10 | Cascade, Box Model và hình nền |
+| Exercise 4.11–4.13 | Cỡ chữ, font chữ và đoạn văn |
 
-## Đường dẫn GitHub Pages
+## Cách xem
 
-[Truy cập trang CSS cơ bản](https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/)
+- Trên máy: mở `CSS-CoBan/index.html` bằng trình duyệt.
+- Trang GitHub Pages: [CSS cơ bản](https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/)
+- Danh sách bài: [Lab 04](https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/Lab04/)
 
-## Hướng dẫn truy cập bài thực hành
-
-1. Mở đường dẫn GitHub Pages ở trên.
-2. Tại trang CSS cơ bản, chọn **Mở trang danh sách Lab 04** hoặc cuộn đến phần **Danh sách Exercise**.
-3. Chọn bài tập muốn xem theo nhóm Exercise.
-4. Có thể mở trực tiếp [trang danh sách Lab 04](https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-CoBan/Lab04/) để truy cập các bài từ Exercise 4.1 đến Exercise 4.13.
-
-Nếu xem trên máy tính, mở `CSS-CoBan/index.html` bằng trình duyệt rồi chọn bài tập tương ứng.
+Sau khi mở trang chủ, chọn bài Exercise trong danh sách để xem kết quả.
