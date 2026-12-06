@@ -8,7 +8,7 @@
 - **GitHub Pages:** https://dtmyduyen150899-rgb.github.io/porfolio-vc/JavaScript-Labs/
 
 ## 2. Mục tiêu thực hiện
-Hoàn thành 03 bài thực hành JavaScript (Lab 08, Lab 09, Lab 10) nhằm rèn luyện kỹ năng lập trình phía client: nắm vững cú pháp JavaScript nền tảng, thao tác cây DOM và xử lý sự kiện người dùng, cũng như ứng dụng thư viện jQuery và AJAX (GET Requests) vào xây dựng giao diện web tương tác cho ứng dụng thương mại điện tử.
+Hoàn thành 03 bài thực hành JavaScript (Lab 08, Lab 09, Lab 10) giúp em nắm những cú pháp JavaScript nền tảng, thao tác cây DOM và xử lý sự kiện người dùng, cũng như ứng dụng thư viện jQuery và AJAX (GET Requests) vào xây dựng giao diện web tương tác cho ứng dụng thương mại điện tử.
 
 ## 3. Cấu trúc thư mục
 ```text
