@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Labs Portfolio - Phát triển ứng dụng TMĐT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">JavaScript Labs | UEH TMĐT</div>
+        <div class="nav-links">
+            <a href="#intro">Giới thiệu</a>
+            <a href="#labs">Danh sách Lab</a>
+            <a href="#knowledge">Kiến thức</a>
+            <a href="#reflection">Tự đánh giá</a>
+            <button id="themeToggle" class="theme-btn" type="button">Chế độ Tối</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <div class="avatar-wrap" title="Ảnh đại diện sinh viên">
+                <!-- Thay thẻ svg bằng <img src="images/avatar.jpg" alt="Ảnh đại diện"> nếu muốn dùng ảnh cá nhân -->
+                <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="120" height="120" fill="#0f766e"/>
+                    <circle cx="60" cy="44" r="22" fill="#f8fafc"/>
+                    <path d="M22 108c4-22 20-34 38-34s34 12 38 34" fill="#f8fafc"/>
+                </svg>
+            </div>
+            <div>
+                <span class="hero-badge">Chương 4: JavaScript &amp; jQuery</span>
+                <h1>[Họ và tên sinh viên]</h1>
+                <div class="student-meta">
+                    <span><strong>MSSV:</strong> [Mã số sinh viên]</span>
+                    <span><strong>Lớp học phần:</strong> [Lớp học phần]</span>
+                    <span><strong>Môn học:</strong> Phát triển ứng dụng TMĐT</span>
+                </div>
+                <a class="btn" href="[Link GitHub cá nhân]" target="_blank" rel="noopener">GitHub Cá Nhân</a>
+                <a class="btn btn-outline" href="#labs" style="margin-left: 0.5rem;">Xem các bài Lab</a>
+            </div>
+        </section>
+
+        <section id="intro" class="section">
+            <h2 class="section-title">Giới thiệu về bài thực hành</h2>
+            <div class="card">
+                <p>
+                    Bộ bài thực hành gồm 03 Lab (Lab 08, Lab 09 và Lab 10) được thực hiện nhằm giúp sinh viên nắm vững nền tảng ngôn ngữ JavaScript, cách thao tác trực tiếp với cây DOM và xử lý sự kiện người dùng, cũng như ứng dụng thư viện jQuery để tối ưu hiệu ứng và gọi dữ liệu bất đồng bộ. Trong phát triển ứng dụng web hiện đại—đặc biệt là các website thương mại điện tử—JavaScript đóng vai trò cốt lõi trong việc tạo ra trải nghiệm mua sắm tương tác mượt mà như kiểm tra biểu mẫu đăng ký, cập nhật giỏ hàng tức thì, lọc sản phẩm và tải dữ liệu không cần tải lại trang.
+                </p>
+            </div>
+        </section>
+
+        <section id="labs" class="section">
+            <h2 class="section-title">Danh sách và liên kết đến các bài Lab</h2>
+            <div class="labs-grid">
+                <article class="lab-card">
+                    <div>
+                        <div class="lab-tag">Lab 08</div>
+                        <h3>JavaScript 1: Language Foundations</h3>
+                        <p>Nền tảng cú pháp JavaScript, biến, mảng, hàm, hàm ẩn danh, đối tượng (String, Date, Math, Object tự định nghĩa) và gỡ lỗi qua Console.</p>
+                    </div>
+                    <a class="btn" href="Lab08/index.html">Mở Lab 08</a>
+                </article>
+
+                <article class="lab-card">
+                    <div>
+                        <div class="lab-tag">Lab 09</div>
+                        <h3>JavaScript 2: DOM and Events</h3>
+                        <p>Truy xuất và biến đổi cây DOM, thêm/xóa phần tử động, lắng nghe sự kiện chuột/tải trang và kiểm tra tính hợp lệ của dữ liệu Form.</p>
+                    </div>
+                    <a class="btn" href="Lab09/index.html">Mở Lab 09</a>
+                </article>
+
+                <article class="lab-card">
+                    <div>
+                        <div class="lab-tag">Lab 10</div>
+                        <h3>JavaScript 3: jQuery</h3>
+                        <p>Tích hợp jQuery với cơ chế fallback, sử dụng bộ chọn nâng cao, xử lý sự kiện, hiệu ứng Fade/Slide/Animate và gọi API JSON qua $.get/jqXHR.</p>
+                    </div>
+                    <a class="btn" href="Lab10/index.html">Mở Lab 10</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="knowledge" class="section">
+            <h2 class="section-title">Những kiến thức và kỹ năng đã học được</h2>
+            <div class="tabs">
+                <button class="tab-btn active" data-target="k-lab08" type="button">Lab 08: Nền tảng JS</button>
+                <button class="tab-btn" data-target="k-lab09" type="button">Lab 09: DOM &amp; Events</button>
+                <button class="tab-btn" data-target="k-lab10" type="button">Lab 10: jQuery &amp; AJAX</button>
+            </div>
+
+            <div class="card">
+                <div id="k-lab08" class="knowledge-panel active">
+                    <h3>Lab 08 – Nền tảng ngôn ngữ JavaScript</h3>
+                    <p>Qua bài thực hành đầu tiên, tôi đã hiểu cách nhúng mã JavaScript trực tiếp hoặc tách ra tệp riêng gắn vào trang HTML, đồng thời biết sử dụng thẻ <code>&lt;noscript&gt;</code> để dự phòng khi trình duyệt tắt JS. Tôi nắm được sự khác biệt giữa kiểu nguyên thủy và đối tượng (như <code>==</code> so với <code>===</code>), cách thao tác với mảng (<code>push</code>, <code>unshift</code>), vòng lặp, hàm có tham số và truyền hàm ẩn danh làm đối số. Ngoài ra, việc xây dựng hàm khởi tạo đối tượng (Constructor) và dùng công cụ Console giúp tôi tổ chức dữ liệu và phát hiện lỗi cú pháp nhanh chóng hơn.</p>
+                </div>
+
+                <div id="k-lab09" class="knowledge-panel">
+                    <h3>Lab 09 – Thao tác DOM và Xử lý Sự kiện</h3>
+                    <p>Bài Lab 09 giúp tôi làm chủ Document Object Model để tìm kiếm phần tử theo ID, lớp, thẻ hoặc bộ chọn CSS (<code>querySelectorAll</code>), cũng như phân biệt nút văn bản và nút phần tử thông qua <code>nodeType</code> khi duyệt cây DOM. Tôi đã thực hành tạo và xóa thẻ HTML bằng mã lệnh, thay đổi lớp CSS động khi người dùng di chuột hoặc nhấn nút. Đặc biệt, kỹ thuật chờ sự kiện <code>load</code> của cửa sổ và chặn gửi biểu mẫu (<code>preventDefault()</code>) khi phát hiện ô nhập liệu bỏ trống là kiến thức rất thực tế để xây dựng tính năng kiểm tra dữ liệu đầu vào.</p>
+                </div>
+
+                <div id="k-lab10" class="knowledge-panel">
+                    <h3>Lab 10 – Thư viện jQuery và Yêu cầu Bất đồng bộ</h3>
+                    <p>Với jQuery, tôi nhận thấy việc viết mã chọn phần tử và gắn nhiều sự kiện liên tiếp (method chaining) trở nên ngắn gọn và nhất quán hơn hẳn JavaScript thuần. Tôi biết cách cấu hình tải jQuery từ CDN kèm phương án dự phòng nội bộ, xây dựng hiệu ứng chuyển động mượt mà như <code>fadeToggle</code>, <code>slideToggle</code>, xem trước ảnh phóng to theo tọa độ chuột và chuỗi hoạt ảnh <code>animate()</code>. Cuối cùng, kỹ thuật gửi yêu cầu GET lấy dữ liệu JSON từ máy chủ kết hợp xử lý <code>.done()</code>, <code>.fail()</code>, <code>.always()</code> của jqXHR giúp giao diện cập nhật dữ liệu linh hoạt mà không phải tải lại trang.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reflection" class="section">
+            <h2 class="section-title">Tự đánh giá sau khi hoàn thành</h2>
+            <div class="card">
+                <p>
+                    Hoàn thành chuỗi 03 bài Lab giúp tôi hệ thống hóa được toàn bộ quy trình lập trình giao diện tương tác, từ cú pháp JavaScript nền tảng, thao tác cây DOM và sự kiện cho đến tối ưu bằng jQuery và gọi dữ liệu bất đồng bộ. Trong đó, Lab 09 về xử lý sự kiện và kiểm tra Form mang lại giá trị thực tiễn cao nhất, dù phần phân biệt thứ tự tải DOM và gỡ lỗi bất đồng bộ ở Lab 10 ban đầu khá thử thách. Những kỹ thuật này có thể áp dụng trực tiếp cho website thương mại điện tử như kiểm tra thông tin đăng ký tài khoản, xem trước ảnh sản phẩm khi rê chuột, cập nhật số lượng giỏ hàng tức thì và tải danh sách sản phẩm động qua JSON. Thời gian tới, tôi cần rèn luyện thêm tư duy tổ chức mã sạch, xử lý ngoại lệ mạng chặt chẽ và làm quen với JavaScript hiện đại (ES6+) để nâng cao hiệu năng ứng dụng web.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Họ và tên sinh viên] – [Mã số sinh viên] | Phát triển ứng dụng TMĐT</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
