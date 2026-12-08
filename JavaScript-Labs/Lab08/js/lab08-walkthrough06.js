@@ -4,7 +4,7 @@ var stringTwo = "Test";
 var stringThree = "Test";
 var stringFour = new String("Test");
 
-document.write("<br>typeof stringOne=" + typeof stringOne);
+documment.write("<br>typeof stringOne=" + typeof stringOne);
 document.write("<br>typeof stringThree=" + typeof stringThree);
 
 if (stringOne == stringTwo)
