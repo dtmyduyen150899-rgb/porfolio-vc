@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 07: Advanced CSS - Layout | Đinh Thị Mỹ Duyên</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --secondary: #1e88e5;
+            --bg: #f4f7fb;
+            --card-bg: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+        .profile-card {
+            max-width: 960px;
+            margin: -2rem auto 2rem;
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .avatar-placeholder {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #dbeafe, #93c5fd);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            font-weight: bold;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+        }
+        .profile-info h2 { color: var(--primary); margin-bottom: 0.5rem; }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.5rem 1.5rem;
+            margin-top: 0.75rem;
+        }
+        .info-grid p strong { color: #374151; }
+        .btn-github {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1.2rem;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.25s ease, transform 0.2s ease;
+        }
+        .btn-github:hover {
+            background-color: var(--secondary);
+            transform: translateY(-2px);
+        }
+        main {
+            max-width: 960px;
+            margin: 0 auto 3rem;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        section h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.35rem;
+        }
+        .exercise-group {
+            margin-bottom: 1.5rem;
+            padding: 1rem 1.25rem;
+            border-left: 4px solid var(--secondary);
+            background: #f8fafc;
+            border-radius: 0 8px 8px 0;
+        }
+        .exercise-group h3 {
+            color: #1e3a8a;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .exercise-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 0.75rem;
+        }
+        .exercise-links a {
+            text-decoration: none;
+            background: white;
+            color: var(--primary);
+            border: 1px solid #bfdbfe;
+            padding: 0.4rem 0.85rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .exercise-links a:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        ul.skills-list { padding-left: 1.25rem; }
+        ul.skills-list li { margin-bottom: 0.5rem; }
+        .reflection-box {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 1.25rem;
+            border-radius: 8px;
+            color: #1e3a8a;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            .profile-card { flex-direction: column; text-align: center; }
+            .info-grid { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chương 5: Advanced CSS – Layout (Lab 07)</h1>
+        <p>Học phần: Phát triển ứng dụng Thương mại điện tử – UEH</p>
+    </header>
+
+    <div class="profile-card">
+        <div class="avatar-placeholder">MD</div>
+        <div class="profile-info">
+            <h2>Đinh Thị Mỹ Duyên</h2>
+            <div class="info-grid">
+                <p><strong>Mã số sinh viên:</strong> [Nhập MSSV của bạn]</p>
+                <p><strong>Lớp học phần:</strong> Phát triển ứng dụng TMĐT</p>
+                <p><strong>Trường:</strong> Đại học Kinh tế TP.HCM (UEH)</p>
+                <p><strong>Chuyên ngành:</strong> Thương mại điện tử</p>
+            </div>
+            <a href="https://github.com/[username-cua-ban]" target="_blank" class="btn-github">Truy cập GitHub Cá nhân</a>
+        </div>
+    </div>
+
+    <main>
+        <section>
+            <h2>1. Giới thiệu về bài thực hành Lab 07</h2>
+            <p>
+                Bài thực hành <strong>Lab 07: Advanced CSS – Layout</strong> tập trung vào các kỹ thuật dàn trang và xử lý giao diện nâng cao trong thiết kế web hiện đại. Thông qua 19 bài tập thực hành, sinh viên nắm vững cách kiểm soát luồng hiển thị tự nhiên (Document Flow), định vị chính xác vị trí các thành phần, xây dựng bố cục đa cột truyền thống lẫn responsive trên nhiều kích thước màn hình, đồng thời tạo hiệu ứng chuyển động mượt mà và ứng dụng nhanh hệ thống lưới (Grid System) của Bootstrap.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Danh sách &amp; Liên kết các Exercise (7.1 – 7.19)</h2>
+
+            <div class="exercise-group">
+                <h3>Nhóm 1: Document Flow, Positioning &amp; Z-Index (Exercise 7.1 – 7.4)</h3>
+                <p>Chuyển đổi phần tử inline/block bằng <code>display</code>, định vị <code>relative</code>, <code>absolute</code> và kiểm soát thứ tự xếp lớp bằng <code>z-index</code>.</p>
+                <div class="exercise-links">
+                    <a href="Lab07/lab07-exercise01.html" target="_blank">Exercise 7.1: Document Flow</a>
+                    <a href="Lab07/lab07-exercise02.html" target="_blank">Exercise 7.2: Relative Positioning</a>
+                    <a href="Lab07/lab07-exercise03.html" target="_blank">Exercise 7.3: Absolute Positioning</a>
+                    <a href="Lab07/lab07-exercise04.html" target="_blank">Exercise 7.4: Z-Index Stacking</a>
+                </div>
+            </div>
+
+            <div class="exercise-group">
+                <h3>Nhóm 2: Float, Clear &amp; Positioning kết hợp (Exercise 7.5 – 7.9)</h3>
+                <p>Bố trí phần tử trôi sang trái/phải với <code>float</code>, ngắt dòng với <code>clear</code> và kết hợp <code>relative</code> + <code>absolute</code> để xếp nhãn/banner chồng lên hình ảnh.</p>
+                <div class="exercise-links">
+                    <a href="Lab07/lab07-exercise05.html" target="_blank">Exercise 7.5: Floating Elements</a>
+                    <a href="Lab07/lab07-exercise06.html" target="_blank">Exercise 7.6: Float in Container</a>
+                    <a href="Lab07/lab07-exercise07.html" target="_blank">Exercise 7.7: Multiple Floats</a>
+                    <a href="Lab07/lab07-exercise08.html" target="_blank">Exercise 7.8: Float &amp; Clear</a>
+                    <a href="Lab07/lab07-exercise09.html" target="_blank">Exercise 7.9: Overlay Positioning</a>
+                </div>
+            </div>
+
+            <div class="exercise-group">
+                <h3>Nhóm 3: Multi-Column Layout &amp; Responsive Design (Exercise 7.10 – 7.13)</h3>
+                <p>Xây dựng bố cục 2 cột, 3 cột, khai báo <code>viewport</code> và sử dụng <code>@media queries</code> để chuyển đổi giao diện Desktop sang Mobile.</p>
+                <div class="exercise-links">
+                    <a href="Lab07/lab07-exercise10.html" target="_blank">Exercise 7.10: Two-Column Layout</a>
+                    <a href="Lab07/lab07-exercise11.html" target="_blank">Exercise 7.11: Three-Column Layout</a>
+                    <a href="Lab07/lab07-exercise12.html" target="_blank">Exercise 7.12 &amp; 7.13: Media Queries &amp; Viewport</a>
+                </div>
+            </div>
+
+            <div class="exercise-group">
+                <h3>Nhóm 4: CSS3 Transforms, Transitions, Filters &amp; Animations (Exercise 7.14 – 7.18)</h3>
+                <p>Biến đổi hình học (xoay, nghiêng, tịnh tiến, thu phóng), hiệu ứng chuyển tiếp khi hover, bộ lọc hình ảnh và hoạt ảnh bằng <code>@keyframes</code>.</p>
+                <div class="exercise-links">
+                    <a href="Lab07/lab07-exercise14.html" target="_blank">Exercise 7.14: Transforms</a>
+                    <a href="Lab07/lab07-exercise15.html" target="_blank">Exercise 7.15: Transitions</a>
+                    <a href="Lab07/lab07-exercise16.html" target="_blank">Exercise 7.16: More Transitions</a>
+                    <a href="Lab07/lab07-exercise17.html" target="_blank">Exercise 7.17: CSS Filters</a>
+                    <a href="Lab07/lab07-exercise18.html" target="_blank">Exercise 7.18: Animations</a>
+                </div>
+            </div>
+
+            <div class="exercise-group">
+                <h3>Nhóm 5: Bootstrap Grid System (Exercise 7.19)</h3>
+                <p>Ứng dụng hệ thống lưới 12 cột của Bootstrap cùng các thành phần Navbar, Panel, List-group, Jumbotron và Nested Columns.</p>
+                <div class="exercise-links">
+                    <a href="Lab07/lab07-exercise19.html" target="_blank">Exercise 7.19: Using Bootstrap</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Những kiến thức và kỹ năng đã học được</h2>
+            <ul class="skills-list">
+                <li><strong>Kiểm soát Document Flow &amp; Positioning:</strong> Hiểu rõ sự khác biệt giữa <code>relative</code> (giữ nguyên không gian cũ) và <code>absolute</code> (thoát khỏi luồng thường, căn theo phần tử cha gần nhất có <code>position</code>), cũng như quy tắc xếp chồng <code>z-index</code> giữa cha và con.</li>
+                <li><strong>Kỹ thuật Float &amp; Clear:</strong> Biết cách cho hình ảnh/khối nội dung nằm cạnh văn bản và dùng <code>clear</code> để tránh vỡ bố cục khi thay đổi độ rộng trình duyệt.</li>
+                <li><strong>Thiết kế Responsive:</strong> Biết cách kết hợp thẻ <code>&lt;meta name="viewport"&gt;</code> với <code>media queries</code> để ẩn menu danh sách dài trên điện thoại và chuyển sang thanh chọn <code>&lt;select&gt;</code> gọn gàng.</li>
+                <li><strong>Hiệu ứng tương tác CSS3:</strong> Thành thạo <code>transform</code>, <code>transition</code>, các bộ lọc <code>filter</code> và chuỗi chuyển động <code>@keyframes</code> giúp giao diện sinh động mà không cần viết JavaScript phức tạp.</li>
+                <li><strong>Bootstrap Framework:</strong> Nắm vững quy tắc chia 12 cột (<code>.container</code>, <code>.row</code>, <code>.col-md-*</code>) và lồng ghép hàng (Nested Rows) để dựng bố cục chuẩn xác, tự động co giãn trên thiết bị di động.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Tự đánh giá sau khi hoàn thành</h2>
+            <div class="reflection-box">
+                <p>
+                    Qua bài thực hành Lab 07, kỹ thuật quan trọng nhất em tiếp thu được là cách kết hợp linh hoạt giữa định vị (<code>relative</code>/<code>absolute</code>), Media Queries và hệ thống lưới 12 cột của Bootstrap để làm chủ bố cục trang web. Trong quá trình thực hiện, phần xử lý <code>z-index</code> lồng nhau (Exercise 7.4) và căn chỉnh bố cục 3 cột bằng <code>position: absolute</code> (Exercise 7.11) đòi hỏi sự cẩn trọng cao vì dễ bị lệch mốc tọa độ nếu quên đặt <code>position: relative</code> cho phần tử bao ngoài. Những kiến thức này có thể vận dụng trực tiếp vào website thương mại điện tử như: chia lưới danh sách sản phẩm responsive (4 cột trên desktop, 1–2 cột trên mobile), gắn nhãn giảm giá/sản phẩm mới (badge "NEW") chồng lên góc ảnh sản phẩm, tạo hiệu ứng zoom nhẹ và đổ bóng khi rê chuột vào thẻ sản phẩm, cũng như tối ưu thanh điều hướng trên điện thoại.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Đinh Thị Mỹ Duyên – Học phần Phát triển ứng dụng Thương mại điện tử (UEH)</p>
+    </footer>
+</body>
+</html>
