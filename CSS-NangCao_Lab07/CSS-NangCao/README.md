@@ -52,5 +52,5 @@ CSS-NangCao/
 5. **Nhóm 7.19 (Bootstrap Grid System):** Xây dựng giao diện hoàn chỉnh với Navbar, Panel, List-group, Jumbotron và hệ thống lưới 12 cột lồng nhau.
 
 ## 5. Hướng dẫn truy cập
-- Mở trực tiếp trang chủ qua GitHub Pages: `https://[username-cua-ban].github.io/[ten-repo]/CSS-NangCao/`
+- Mở trực tiếp trang chủ qua GitHub Pages: https://github.com/dtmyduyen150899-rgb/porfolio-vc.git
 - Từ trang chủ `index.html`, nhấn vào từng nút liên kết Exercise tương ứng để kiểm tra kết quả hiển thị trên trình duyệt.
