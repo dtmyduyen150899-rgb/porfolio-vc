@@ -6,7 +6,7 @@
 - **Lớp học phần:** Phát triển ứng dụng Thương mại điện tử – UEH
 - **GitHub Repository:** https://github.com/dtmyduyen150899-rgb/porfolio-vc.git
 
-- **GitHub Pages:** `https://dtmyduyen150899-rgb/porfolio-vc/CSS-NangCao_Lab07
+- **GitHub Pages:** ` https://dtmyduyen150899-rgb.github.io/porfolio-vc/CSS-NangCao_Lab07
 - Kiểm soát cách hiển thị của các phần tử trong luồng tài liệu (Document Flow) với thuộc tính `display`.
 - Thực hành định vị phần tử bằng `relative`, `absolute` và kiểm soát thứ tự xếp lớp bằng `z-index`.
 - Sử dụng `float` và `clear` để bố trí nội dung và xây dựng bố cục 2 cột, 3 cột.
