@@ -2,12 +2,11 @@
 
 ## 1. Thông tin sinh viên
 - **Họ và tên:** Đinh Thị Mỹ Duyên
-- **Mã số sinh viên:** [Nhập MSSV của bạn]
+- **Mã số sinh viên:** 89244020101
 - **Lớp học phần:** Phát triển ứng dụng Thương mại điện tử – UEH
-- **GitHub Repository:** `https://github.com/[username-cua-ban]/[ten-repo]`
-- **GitHub Pages:** `https://[username-cua-ban].github.io/[ten-repo]/CSS-NangCao/`
+- **GitHub Repository:** https://github.com/dtmyduyen150899-rgb/porfolio-vc.git
 
-## 2. Mục tiêu thực hiện Lab 07
+- **GitHub Pages:** `https://dtmyduyen150899-rgb/porfolio-vc/CSS-NangCao_Lab07
 - Kiểm soát cách hiển thị của các phần tử trong luồng tài liệu (Document Flow) với thuộc tính `display`.
 - Thực hành định vị phần tử bằng `relative`, `absolute` và kiểm soát thứ tự xếp lớp bằng `z-index`.
 - Sử dụng `float` và `clear` để bố trí nội dung và xây dựng bố cục 2 cột, 3 cột.
