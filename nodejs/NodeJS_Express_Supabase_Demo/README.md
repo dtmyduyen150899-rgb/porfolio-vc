@@ -12,7 +12,7 @@ npm install
 npm start
 ```
 
-Mở trình duyệt: http://localhost:8080
+Mở trình duyệt: http://localhost:8081
 
 ## 3. Nội dung được minh họa
 - Express và routing.
