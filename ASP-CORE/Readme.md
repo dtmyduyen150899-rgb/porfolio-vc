@@ -6,7 +6,7 @@
 - **Giảng viên hướng dẫn:** TS. Nguyễn Mạnh Tuấn (`tuannm@ueh.edu.vn`)
 
 ## 1. Mô tả dự án
-Website thương mại điện tử / quản lý danh mục sản phẩm (phim) xây dựng theo mô hình ASP.NET Core MVC, hỗ trợ quản lý thể loại và sản phẩm, tải ảnh minh họa, giỏ hàng lưu bằng Session, đặt hàng (Checkout) và kết nối cơ sở dữ liệu SQL Server (có thể triển khai lên Somee).
+Website thương mại điện tử / quản lý danh mục sản phẩm (phim) xây dựng theo mô hình ASP.NET Core MVC, hỗ trợ quản lý thể loại và sản phẩm, tải ảnh minh họa, giỏ hàng lưu bằng Session, đặt hàng (Checkout) và kết nối cơ sở dữ liệu SQL Server ( triển khai lên Somee).
 
 ## 2. Công nghệ sử dụng
 - **Framework & Ngôn ngữ:** ASP.NET Core MVC (.NET 10 SDK theo hướng dẫn môn học), C#
