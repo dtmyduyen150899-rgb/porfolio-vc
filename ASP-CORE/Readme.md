@@ -3,7 +3,7 @@
 - **Sinh viên:** Đinh Thị Mỹ Duyên
 - **MSSV:** 89244020101
 - **Học phần:** Phát triển ứng dụng TMĐT – UEH
-- **Giảng viên hướng dẫn:** TS. Nguyễn Mạnh Tuấn (`tuannm@ueh.edu.vn`)
+- **Giảng viên hướng dẫn:** TS. Nguyễn Mạnh Tuấn 
 
 ## 1. Mô tả dự án
 Website thương mại điện tử / quản lý danh mục sản phẩm (phim) xây dựng theo mô hình ASP.NET Core MVC, hỗ trợ quản lý thể loại và sản phẩm, tải ảnh minh họa, giỏ hàng lưu bằng Session, đặt hàng (Checkout) và kết nối cơ sở dữ liệu SQL Server ( triển khai lên Somee).
